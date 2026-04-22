@@ -1,0 +1,9 @@
+{
+  "crafting_complete": {
+    "sounds": [
+      "ae2cts:crafting_complete"
+    ],
+    "subtitle": "subtitles.ae2cts.crafting_complete"
+  }
+}
+
