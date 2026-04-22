@@ -23,7 +23,7 @@ public class CraftingSoundConfigScreen extends Screen {
     private String customSoundInput = "";
     private boolean usingCustom = false;
 
-    protected CraftingSoundConfigScreen(Screen parent) {
+    public CraftingSoundConfigScreen(Screen parent) {
         super(Component.literal("AE2 Crafting Toast Sound Settings")  );
         this.parent = parent;
     }
